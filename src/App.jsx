@@ -230,7 +230,7 @@ const App = () => {
         </div>
       </header>
 
-      <main className="max-w-6xl mx-auto p-6">
+      <main className="max-w-7xl mx-auto p-6">
         <div className="bg-white rounded-[32px] shadow-xl p-8 mb-10 border border-slate-100">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
             <div>
@@ -274,7 +274,7 @@ const App = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {filteredData.map((item, index) => (
             <div key={item.id} onClick={() => setSelectedItem(item)} className="bg-white rounded-[32px] overflow-hidden border border-slate-100 shadow-sm hover:shadow-2xl transition-all cursor-pointer group flex flex-col md:flex-row">
               <div className="md:w-2/5 relative h-52 md:h-auto bg-slate-100">
